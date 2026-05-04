@@ -4,6 +4,7 @@ build/
 *.a
 *.so
 
+fileserver.exe
 # Runtime data (keep directory stubs but not content)
 data/uploads/*
 data/metadata.json
