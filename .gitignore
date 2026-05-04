@@ -1,0 +1,24 @@
+# Build artifacts
+build/
+*.o
+*.a
+*.so
+
+# Runtime data (keep directory stubs but not content)
+data/uploads/*
+data/metadata.json
+data/*.tmp
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Compile commands (optionally kept for tooling)
+compile_commands.json
